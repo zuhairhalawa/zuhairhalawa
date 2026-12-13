@@ -67,6 +67,7 @@ Each name links to a page that explains the project in plain words, with its lim
 
 ## Also
 
+- **Second place in the [BioHACK3D](https://csaw.io/competition/biohack-3d) hackathon**, a CSAW security competition.
 - **Founder of [NFC'er](https://nfcer.ae)**, an NFC products business in the UAE: smart business cards and digital business profiles.
 - **Hikvision certificates** (CGSP-CCTV, CGSA-CCTV, CGSA-Access Control), completed during internship training at Hikvision's MENA headquarters and listed on [my LinkedIn profile](https://www.linkedin.com/in/zuhair-hussein-halawa/).
 - **Cisco badges** on Credly: [Introduction to Modern AI](https://www.credly.com/badges/ffa53aed-add3-48ed-a223-d5235f6ead5f) and [Computer Hardware Basics](https://www.credly.com/badges/bb47ec84-7da8-42d1-b45c-7a02bd4f0a8e/linked_in_profile).
