@@ -69,6 +69,10 @@ Each name links to a page that explains the project in plain words, with its lim
 
 - **Second place in the [BioHACK3D 2026](https://csaw.io/competition/biohack-3d) hackathon**, part of CSAW'26 at NYU Abu Dhabi.
 - **Founder of [NFC'er](https://nfcer.ae)**, an NFC products business in the UAE: smart business cards and digital business profiles.
+
+## Certifications and training
+
+- **[Developing Secure Software (LFD121)](https://www.credly.com/badges/1eb4d93a-7b9f-4c72-933e-3bc03424f71f)**, a course from The Linux Foundation: final exam passed in December 2026, with a certificate of completion and a badge you can verify on Credly.
 - **Hikvision certificates** (CGSP-CCTV, CGSA-CCTV, CGSA-Access Control), completed during internship training at Hikvision's MENA headquarters and listed on [my LinkedIn profile](https://www.linkedin.com/in/zuhair-hussein-halawa/).
 - **Cisco badges** on Credly: [Introduction to Modern AI](https://www.credly.com/badges/ffa53aed-add3-48ed-a223-d5235f6ead5f) and [Computer Hardware Basics](https://www.credly.com/badges/bb47ec84-7da8-42d1-b45c-7a02bd4f0a8e/linked_in_profile).
 
