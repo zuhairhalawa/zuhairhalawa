@@ -53,6 +53,17 @@ Each name links to a page that explains the project in plain words, with its lim
 | **[FreshQ](https://zuhairhalawa.com/projects/freshq/)** | Helps volunteers find questions nobody has answered yet, while the person asking is still waiting. | [code](https://github.com/zuhairhalawa/FreshQ) · [npm](https://www.npmjs.com/package/@zuhairhalawa/freshq) |
 | **[CIFirstAid](https://zuhairhalawa.com/projects/cifirstaid/)** | Points a developer to the likely cause when their project's automatic checks fail. | [code](https://github.com/zuhairhalawa/CIFirstAid) · [npm](https://www.npmjs.com/package/@zuhairhalawa/ci-first-aid) |
 | **[ReadmeProof](https://zuhairhalawa.com/projects/readmeproof/)** | Saves a new user from following setup instructions that no longer work. | [code](https://github.com/zuhairhalawa/ReadmeProof) · [npm](https://www.npmjs.com/package/@zuhairhalawa/readmeproof) |
+| **[Docs Lint Lite](https://github.com/zuhairhalawa/docs-lint-lite)** | Fails a pull request on malformed Markdown and on links between a project's own pages that point nowhere. | [code](https://github.com/zuhairhalawa/docs-lint-lite) · [Marketplace](https://github.com/marketplace/actions/docs-lint-lite) |
+
+**Developer kits** (paid)
+
+| Kit | What it gives you | |
+| :--- | :--- | :--- |
+| **[Docs CI Kit](https://zuhairhalawa.com/kits/docs-ci-kit/)** | Four ready-to-copy CI jobs that fail a pull request on broken links, malformed Markdown, an invalid OpenAPI description or a broken workflow file. GitHub Actions and GitLab CI. | [Ko-fi](https://ko-fi.com/s/7df0997877?utm_source=github-profile&utm_medium=github&utm_campaign=kits-launch) |
+| **[pytest Retrofit Kit](https://zuhairhalawa.com/kits/pytest-retrofit-kit/)** | A step-by-step method, templates and a worked example for adding a useful test suite to a Python package that has none. | [Ko-fi](https://ko-fi.com/s/47d3a4a261?utm_source=github-profile&utm_medium=github&utm_campaign=kits-launch) |
+| **[README & Install Guide Kit](https://zuhairhalawa.com/kits/readme-install-kit/)** | Templates, a review checklist and a small checker for READMEs and install guides whose commands work as written. | [Ko-fi](https://ko-fi.com/s/f6a085a113?utm_source=github-profile&utm_medium=github&utm_campaign=kits-launch) |
+
+<sub>Each name links to a free preview with the kit's full file list. Free tutorial: [Pin down untested Python before you change it](https://zuhairhalawa.com/writing/pytest-retrofit/).</sub>
 
 **Apps and games**
 
