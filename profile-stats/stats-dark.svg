@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Zuhair Halawa&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 2331, Total Commits  (last year) : 616, Total PRs: 208, Total Issues: 0, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 2347, Total Commits  (last year) : 616, Total PRs: 208, Total Issues: 0, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 36.50202483360818;
+        stroke-dashoffset: 36.48425021102656;
       }
     }
   
